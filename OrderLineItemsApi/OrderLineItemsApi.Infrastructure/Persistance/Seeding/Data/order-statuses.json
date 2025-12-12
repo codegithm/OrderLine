@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "Pending",
+    "Description": "Order is pending",
+    "DisplayOrder": 1
+  },
+  {
+    "Name": "Paid",
+    "Description": "Order has been paid",
+    "DisplayOrder": 2
+  },
+  {
+    "Name": "Fulfilled",
+    "Description": "Order has been fulfilled",
+    "DisplayOrder": 3
+  },
+  {
+    "Name": "Cancelled",
+    "Description": "Order has been cancelled",
+    "DisplayOrder": 4
+  },
+  {
+    "Name": "Shipped",
+    "Description": "Order has been shipped",
+    "DisplayOrder": 5
+  }
+]

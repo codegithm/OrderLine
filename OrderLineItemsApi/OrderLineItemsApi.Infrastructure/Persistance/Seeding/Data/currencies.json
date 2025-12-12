@@ -1,0 +1,114 @@
+[
+  {
+    "Code": "ZAR",
+    "Name": "South African Rand",
+    "Symbol": "R",
+    "CountryCode": "ZA",
+    "CountryName": "South Africa"
+  },
+  {
+    "Code": "BWP",
+    "Name": "Botswana Pula",
+    "Symbol": "P",
+    "CountryCode": "BW",
+    "CountryName": "Botswana"
+  },
+  {
+    "Code": "MZN",
+    "Name": "Mozambican Metical",
+    "Symbol": "MT",
+    "CountryCode": "MZ",
+    "CountryName": "Mozambique"
+  },
+  {
+    "Code": "NAD",
+    "Name": "Namibian Dollar",
+    "Symbol": "N$",
+    "CountryCode": "NA",
+    "CountryName": "Namibia"
+  },
+  {
+    "Code": "ZMW",
+    "Name": "Zambian Kwacha",
+    "Symbol": "ZK",
+    "CountryCode": "ZM",
+    "CountryName": "Zambia"
+  },
+  {
+    "Code": "ZWL",
+    "Name": "Zimbabwean Dollar",
+    "Symbol": "Z$",
+    "CountryCode": "ZW",
+    "CountryName": "Zimbabwe"
+  },
+  {
+    "Code": "SZL",
+    "Name": "Swazi Lilangeni",
+    "Symbol": "E",
+    "CountryCode": "SZ",
+    "CountryName": "Eswatini"
+  },
+  {
+    "Code": "LSL",
+    "Name": "Lesotho Loti",
+    "Symbol": "L",
+    "CountryCode": "LS",
+    "CountryName": "Lesotho"
+  },
+  {
+    "Code": "MWK",
+    "Name": "Malawian Kwacha",
+    "Symbol": "MK",
+    "CountryCode": "MW",
+    "CountryName": "Malawi"
+  },
+  {
+    "Code": "AOA",
+    "Name": "Angolan Kwanza",
+    "Symbol": "Kz",
+    "CountryCode": "AO",
+    "CountryName": "Angola"
+  },
+  {
+    "Code": "MGA",
+    "Name": "Malagasy Ariary",
+    "Symbol": "Ar",
+    "CountryCode": "MG",
+    "CountryName": "Madagascar"
+  },
+  {
+    "Code": "MUR",
+    "Name": "Mauritian Rupee",
+    "Symbol": "₨",
+    "CountryCode": "MU",
+    "CountryName": "Mauritius"
+  },
+  {
+    "Code": "SCR",
+    "Name": "Seychellois Rupee",
+    "Symbol": "₨",
+    "CountryCode": "SC",
+    "CountryName": "Seychelles"
+  },
+  {
+    "Code": "TZS",
+    "Name": "Tanzanian Shilling",
+    "Symbol": "TSh",
+    "CountryCode": "TZ",
+    "CountryName": "Tanzania"
+  },
+  {
+    "Code": "CDF",
+    "Name": "Congolese Franc",
+    "Symbol": "FC",
+    "CountryCode": "CD",
+    "CountryName": "DRC"
+  },
+  {
+    "Code": "USD",
+    "Name": "US Dollar",
+    "Symbol": "$",
+    "CountryCode": "US",
+    "CountryName": "United States"
+  }
+]

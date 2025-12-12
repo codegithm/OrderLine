@@ -1,0 +1,72 @@
+[
+  {
+    "Sku": "LAPTOP-001",
+    "Name": "Business Laptop",
+    "Description": "High-performance business laptop",
+    "UnitPrice": 15999.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "MONITOR-001",
+    "Name": "27\" Monitor",
+    "Description": "27 inch 4K monitor",
+    "UnitPrice": 5499.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "KEYBOARD-001",
+    "Name": "Mechanical Keyboard",
+    "Description": "RGB mechanical keyboard",
+    "UnitPrice": 1299.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "MOUSE-001",
+    "Name": "Wireless Mouse",
+    "Description": "Ergonomic wireless mouse",
+    "UnitPrice": 599.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "HEADSET-001",
+    "Name": "Noise-Cancelling Headset",
+    "Description": "Professional headset with mic",
+    "UnitPrice": 2499.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "WEBCAM-001",
+    "Name": "HD Webcam",
+    "Description": "1080p HD webcam",
+    "UnitPrice": 899.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "DOCK-001",
+    "Name": "USB-C Docking Station",
+    "Description": "Multi-port docking station",
+    "UnitPrice": 3299.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "CHAIR-001",
+    "Name": "Ergonomic Office Chair",
+    "Description": "Adjustable office chair",
+    "UnitPrice": 4999.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "DESK-001",
+    "Name": "Standing Desk",
+    "Description": "Electric height-adjustable desk",
+    "UnitPrice": 8999.99,
+    "CurrencyCode": "ZAR"
+  },
+  {
+    "Sku": "SSD-001",
+    "Name": "1TB SSD",
+    "Description": "NVMe solid state drive",
+    "UnitPrice": 1899.99,
+    "CurrencyCode": "ZAR"
+  }
+]
